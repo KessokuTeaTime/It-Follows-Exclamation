@@ -1,3 +1,11 @@
-### Maintenance Update
+# Changelog
 
-- **Use** fully semantic versioning.
+## 1.1.2
+
+- Updated for Minecraft 26.2.
+- Added NeoForge support through Architectury.
+- Removed the brittle option-list index lookup and unnecessary Fabric API dependency.
+
+## 1.1.1
+
+- Adopted semantic versioning.

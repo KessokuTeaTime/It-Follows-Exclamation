@@ -2,9 +2,8 @@
   "schemaVersion": 1,
   "id": "itfollows",
   "version": "${version}",
-
-  "name": "${display.name.get()}",
-  "description": "Let the cursor follow the 'GUI Scale' button so they won't separate!",
+  "name": "${displayName}",
+  "description": "Keeps the cursor on the GUI Scale button while its position changes.",
   "authors": [
     "Kessoku Tea Time",
     "KrLite"
@@ -14,26 +13,15 @@
     "sources": "https://github.com/KessokuTeaTime/It-Follows-Exclamation",
     "issues": "https://github.com/KessokuTeaTime/It-Follows-Exclamation/issues"
   },
-
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-only",
   "icon": "assets/itfollows/icon.png",
-
   "environment": "client",
-  "entrypoints": {
-    "client": [
-      "band.kessokuteatime.itfollows.ItFollows"
-    ]
-  },
   "mixins": [
     "itfollows.mixins.json"
   ],
-  "accessWidener": "itfollows.accesswidener",
-
   "depends": {
-    "fabricloader": "*",
-    "fabric-api": "*",
-    "minecraft": "1.21.x"
-  },
-  "suggests": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "minecraft": "${fabricMinecraftVersionRange}",
+    "java": ">=${javaVersion}"
   }
 }
