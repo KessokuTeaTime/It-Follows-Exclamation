@@ -1,6 +1,7 @@
 package band.kessokuteatime.itfollows.mixin;
 
 import band.kessokuteatime.itfollows.GuiScaleButtonMarker;
+import band.kessokuteatime.itfollows.ItFollows;
 import net.minecraft.client.Options;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.screens.Screen;
