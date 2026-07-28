@@ -8,8 +8,21 @@ import net.minecraft.client.gui.components.AbstractWidget;
 
 public final class ItFollows {
 	public static final String ID = "itfollows";
+	private static boolean followRequested;
 
 	private ItFollows() {
+	}
+
+	public static void requestFollow() {
+		followRequested = true;
+	}
+
+	public static void followIfRequested(AbstractWidget widget) {
+		if (!followRequested) {
+			return;
+		}
+		followRequested = false;
+		followCursor(widget);
 	}
 
 	public static void followCursor(AbstractWidget widget) {
