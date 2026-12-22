@@ -1,9 +1,5 @@
-# Changelog
+### Changes
 
-## 1.1.2
-
-- Updated for Minecraft 26.1 through 26.1.2 on Fabric and 26.1.2 on NeoForge.
-- Added NeoForge support through Architectury.
-- Avoided crashes when other mods replace or remove the GUI scale control.
-- Prevented pending cursor-follow requests from carrying over to another screen.
-- Fixed cursor repositioning after GUI scale changes rebuild the video settings layout.
+- Port to Minecraft 26.1–26.1.2 on Fabric and 26.1.2 on NeoForge.
+- Fix cursor tracking after changing GUI scale.
+- Fix a crash with custom video settings.
