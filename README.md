@@ -6,7 +6,7 @@ This useful mod sticks your cursor to the `GUI Scale` button when adjusting the 
 
 Just like this:
 
-![demonstration](https://github.com/KessokuTeaTime/It-Follows-Exclamation/blob/artwork/content/demonstration.gif)
+![demonstration](https://raw.githubusercontent.com/KessokuTeaTime/artwork/main/videos/It-Follows-Exclamation/demonstration.gif)
 
 The mod is client-side and supports **Minecraft 26.1 through 26.1.2** on **Fabric** and **26.1.2** on **NeoForge**.
 
