@@ -8,7 +8,7 @@ Just like this:
 
 ![demonstration](https://github.com/KessokuTeaTime/It-Follows-Exclamation/blob/artwork/content/demonstration.gif)
 
-The mod is client-side and supports **Fabric** and **NeoForge** on **Minecraft 26.1 through 26.1.2**.
+The mod is client-side and supports **Minecraft 26.1 through 26.1.2** on **Fabric** and **26.1.2** on **NeoForge**.
 
 ## License
 
